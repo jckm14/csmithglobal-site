@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C Smith Global</title>
+<meta name="claude:search" content="Website for C Smith Global, an independent network and cloud design consultancy. Visitors read three fixed-price offers (a network design review, an Azure hub-spoke blueprint, a migration and cutover plan), see how the engagement works, and buy or email. Light engineering-drawing look with a network topology diagram, also a small-business services landing page.">
+<meta name="description" content="Fixed-price network and cloud design from an engineer with 10 years on Azure, Palo Alto, Cisco and Arista. Design reviews, Azure hub-spoke blueprints, and migration plans with a set price and a set delivery date.">
+<meta name="author" content="C Smith Global">
+<link rel="canonical" href="https://csmithglobal.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="C Smith Global">
+<meta property="og:title" content="C Smith Global: fixed-price network and cloud design">
+<meta property="og:description" content="Design reviews, Azure hub-spoke blueprints, and migration plans. Set price, set delivery date, written deliverables.">
+<meta property="og:url" content="https://csmithglobal.com/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"C Smith Global","url":"https://csmithglobal.com/","description":"Fixed-price network and cloud design consulting: design reviews, Azure hub-spoke blueprints, migration and cutover plans.","areaServed":"US","address":{"@type":"PostalAddress","addressLocality":"Fort Worth","addressRegion":"TX","addressCountry":"US"},"knowsAbout":["Azure networking","Palo Alto PAN-OS","Cisco","Arista","Meraki","Data center migration"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: engineering drawing sheet. Left-aligned 12-col rhythm, hairline rules, mono labels the way a diagram is annotated. */
+:root{--paper:#f2f5f5;--card:#ffffff;--ink:#13232c;--muted:#52646d;--line:#c6d1d3;--accent:#0b5cab;--signal:#c96a00;
+--display:"IBM Plex Sans Condensed","Arial Narrow",Arial,sans-serif;--body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0e191f;--card:#15242c;--ink:#e5edef;--muted:#9db0b8;--line:#2b3c45;--accent:#74b4ff;--signal:#f0a23c;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#0e191f;--card:#15242c;--ink:#e5edef;--muted:#9db0b8;--line:#2b3c45;--accent:#74b4ff;--signal:#f0a23c;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--body)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4vw,38px)}p{margin:0}a{color:var(--accent)}
+.tag{font:500 12.5px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+section{padding:64px 0;border-top:1px solid var(--line)}
+:focus-visible{outline:2px solid var(--signal);outline-offset:3px}
+.btn{display:inline-block;background:var(--accent);color:var(--paper);font:600 16px/1 var(--body);padding:14px 20px;border-radius:3px;text-decoration:none;border:1px solid var(--accent)}
+.btn:hover{filter:brightness(1.1)}.btn.ghost{background:transparent;color:var(--accent)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{padding:18px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font:700 20px/1 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+nav{display:flex;gap:22px;flex-wrap:wrap}nav a{font-size:15px;color:var(--ink);text-decoration:none}nav a:hover{color:var(--accent)}
+</style>
+<header><div class="wrap">
+  <a class="brand" href="#top">C Smith Global</a>
+  <nav aria-label="Main"><a href="#offers">Offers</a><a href="#process">How it works</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<style>
+.hero{padding:40px 0 72px;border-top:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(38px,6vw,62px);margin:14px 0 20px}
+.hero p.lead{font-size:19px;color:var(--muted);max-width:34em}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.topo{width:100%;height:auto;display:block}
+.topo text{font:500 11px var(--mono);fill:var(--muted)}.topo .n{fill:var(--card);stroke:var(--ink);stroke-width:1.5}
+.topo .l{stroke:var(--line);stroke-width:1.5}.topo .hot{stroke:var(--accent);stroke-width:2}.topo .dot{fill:var(--signal)}.topo .nm{fill:var(--ink);font-weight:500}
+@media (max-width:800px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<div class="hero" id="top"><div class="wrap">
+  <div>
+    <p class="tag">Network and cloud design, fixed price</p>
+    <h1>A network design you can build from, at a price you know up front.</h1>
+    <p class="lead">I review, design, and plan enterprise networks across Azure, Palo Alto, Cisco, and Arista. You get a written deliverable on a set date for a set fee. Your team does the build with a plan they can trust.</p>
+    <div class="cta"><a class="btn" href="#offers">See the three offers</a><a class="btn ghost" href="#process">How it works</a></div>
+  </div>
+  <svg class="topo" viewBox="0 0 460 340" role="img" aria-label="Hub and spoke network diagram: on-premises site connected to an Azure hub with a firewall, with production, development and shared-services spokes">
+    <line class="l hot" x1="70" y1="170" x2="205" y2="170"/><line class="l" x1="255" y1="170" x2="380" y2="60"/><line class="l" x1="255" y1="170" x2="390" y2="170"/><line class="l" x1="255" y1="170" x2="380" y2="280"/>
+    <circle class="dot" cx="138" cy="170" r="4"/>
+    <rect class="n" x="20" y="145" width="70" height="50" rx="2"/><text class="nm" x="55" y="167" text-anchor="middle">on-prem</text><text x="55" y="183" text-anchor="middle">core sw</text>
+    <text x="138" y="158" text-anchor="middle">ExpressRoute</text><text x="138" y="190" text-anchor="middle">+ IPsec backup</text>
+    <rect class="n" x="195" y="130" width="80" height="80" rx="2"/><text class="nm" x="235" y="160" text-anchor="middle">hub-vnet</text><text x="235" y="176" text-anchor="middle">10.0.0.0/22</text><text x="235" y="192" text-anchor="middle">fw · dns</text>
+    <rect class="n" x="350" y="36" width="96" height="48" rx="2"/><text class="nm" x="398" y="57" text-anchor="middle">spoke-prod</text><text x="398" y="73" text-anchor="middle">10.1.0.0/16</text>
+    <rect class="n" x="360" y="146" width="96" height="48" rx="2"/><text class="nm" x="408" y="167" text-anchor="middle">spoke-shared</text><text x="408" y="183" text-anchor="middle">10.3.0.0/20</text>
+    <rect class="n" x="350" y="256" width="96" height="48" rx="2"/><text class="nm" x="398" y="277" text-anchor="middle">spoke-dev</text><text x="398" y="293" text-anchor="middle">10.2.0.0/16</text>
+    <text x="20" y="328">fig. 1: the kind of drawing every engagement ends with</text>
+  </svg>
+</div></div>
+
+<style>
+.offers-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
+.offers-head p{color:var(--muted);max-width:36em;margin-top:10px}
+.draft{font:400 12.5px/1.4 var(--mono);color:var(--signal);border:1px dashed var(--signal);padding:6px 10px;border-radius:3px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.offer{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--ink);padding:26px 24px;display:flex;flex-direction:column;gap:14px}
+.offer.pick{border-top-color:var(--accent)}
+.offer h3{font-size:25px}.offer .for{color:var(--muted);font-size:15.5px}
+.price{font:700 40px/1 var(--display);font-variant-numeric:tabular-nums}.price small{font:400 13px var(--mono);color:var(--muted);margin-left:8px}
+.offer ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:15.5px;flex:1}
+.offer li{padding-left:18px;position:relative}.offer li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:2px;background:var(--accent)}
+.offer .btn{text-align:center}
+@media (max-width:860px){.grid{grid-template-columns:1fr}}
+</style>
+<section id="offers"><div class="wrap">
+  <div class="offers-head">
+    <div><p class="tag">Offers</p><h2>Three engagements. Fixed scope, fixed fee.</h2><p>No hourly billing and no open-ended retainer. Each one ends with documents your engineers can act on and a call to walk through them.</p></div>
+  </div>
+  <div class="grid">
+    <article class="offer">
+      <p class="tag">01 · Review</p><h3>Network Design Review</h3>
+      <p class="for">For teams that inherited a network, or are about to change one, and want a second set of eyes first.</p>
+      <p class="price">$1,500<small>5 business days</small></p>
+      <ul><li>Review of your diagrams, configs, and known pain points</li><li>Written findings ranked by risk, with a recommended fix for each</li><li>Annotated topology showing single points of failure</li><li>60-minute readout call with your team</li></ul>
+      <a class="btn" data-offer="review" href="mailto:hello@csmithglobal.com?subject=Network%20Design%20Review">Buy the review</a>
+    </article>
+    <article class="offer pick">
+      <p class="tag">02 · Design</p><h3>Azure Hub-Spoke Blueprint</h3>
+      <p class="for">For companies moving into Azure, or cleaning up VNets that grew without a plan.</p>
+      <p class="price">$4,500<small>10 business days</small></p>
+      <ul><li>Hub-spoke design: address plan, routing, firewall placement, DNS</li><li>Hybrid connectivity design for ExpressRoute or site-to-site VPN</li><li>Infrastructure-as-code starter your team can deploy from</li><li>Design document and a 90-minute walkthrough</li></ul>
+      <a class="btn" data-offer="blueprint" href="mailto:hello@csmithglobal.com?subject=Azure%20Hub-Spoke%20Blueprint">Buy the blueprint</a>
+    </article>
+    <article class="offer">
+      <p class="tag">03 · Plan</p><h3>Migration and Cutover Plan</h3>
+      <p class="for">For a hardware refresh, vendor change, or circuit replacement where downtime has to be planned to the minute.</p>
+      <p class="price">$6,000<small>10 to 15 business days</small></p>
+      <ul><li>Target design, such as a Cisco to Arista data center move</li><li>Step-by-step method of procedure with rollback at every stage</li><li>Pre-check and post-check lists with expected output</li><li>Plan review with the engineers who will run the change</li></ul>
+      <a class="btn" data-offer="migration" href="mailto:hello@csmithglobal.com?subject=Migration%20and%20Cutover%20Plan">Buy the plan</a>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:32px;counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;border-top:1px solid var(--ink);padding-top:16px}
+.steps li::before{content:"step " counter(s);font:500 12.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.steps h3{font-size:22px;margin:8px 0}.steps p{color:var(--muted);font-size:16px}
+.scope{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+.scope div{border:1px solid var(--line);padding:20px 22px;background:var(--card)}
+.scope h3{font-size:19px;margin-bottom:8px}.scope p{font-size:15.5px;color:var(--muted)}
+@media (max-width:800px){.steps,.scope{grid-template-columns:1fr}}
+</style>
+<section id="process"><div class="wrap">
+  <p class="tag">How it works</p><h2>Buy, send what you have, get the plan.</h2>
+  <ol class="steps">
+    <li><h3>Buy and book</h3><p>Pay the fixed fee and pick a kickoff time. I confirm scope in writing the same day, and refund in full if the work is not a fit.</p></li>
+    <li><h3>Send what you have</h3><p>Diagrams, exported configs, and a 45-minute kickoff call. Rough drawings and partial exports are fine. Everything is covered by an NDA.</p></li>
+    <li><h3>Get the deliverable</h3><p>Written documents arrive on the agreed date. We walk through them on a call, and you have two weeks of email follow-up for questions.</p></li>
+  </ol>
+  <div class="scope">
+    <div><h3>What I do</h3><p>Design, review, and planning. I advise your engineers and hand them documents precise enough to build from.</p></div>
+    <div><h3>What I do not do</h3><p>On-call support, break/fix, or hands-on-keyboard changes in your production network. Your team, or your MSP, runs the build.</p></div>
+  </div>
+</div></section>
+
+<style>
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:48px}
+.about p{margin-top:16px;max-width:36em}
+.spec{font:400 14px/1.5 var(--mono);border:1px solid var(--line);background:var(--card);margin:0;padding:6px 20px;align-self:start}
+.spec div{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}.spec div:last-child{border:0}
+.spec dt{color:var(--muted)}.spec dd{margin:0}
+@media (max-width:800px){.about{grid-template-columns:1fr}}
+</style>
+<section id="about"><div class="wrap about">
+  <div>
+    <p class="tag">About</p><h2>Ten years of building the networks I now design.</h2>
+    <p>I'm Chris, a network and cloud engineer based in Fort Worth, Texas. I have spent a decade working on enterprise networks and on client networks in managed-services settings.</p>
+    <p>Recent work includes a data center refresh from Cisco to Arista, where I did the design, the cutover planning, and the migration, and a fiber ring replacement for a major site, from vendor coordination through cutover.</p>
+    <p>I started C Smith Global to do the part of the job that matters most before any change window: getting the design and the plan right.</p>
+  </div>
+  <dl class="spec">
+    <div><dt>cloud</dt><dd>Azure networking, hub-spoke, hybrid connectivity</dd></div>
+    <div><dt>firewall</dt><dd>Palo Alto PAN-OS, Cisco ASA</dd></div>
+    <div><dt>switching</dt><dd>Arista, Cisco, Meraki</dd></div>
+    <div><dt>access</dt><dd>Cisco ISE</dd></div>
+    <div><dt>compute</dt><dd>VMware environments</dd></div>
+    <div><dt>certs</dt><dd>Cisco CCNA</dd></div>
+    <div><dt>education</dt><dd>B.S. Network Engineering, A.S. Cybersecurity</dd></div>
+  </dl>
+</div></section>
+
+<style>
+.faq{max-width:760px;margin-top:24px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{font:600 18px/1.35 var(--body);cursor:pointer}details p{margin-top:10px;color:var(--muted)}
+</style>
+<section id="faq"><div class="wrap">
+  <p class="tag">FAQ</p><h2>Questions before you buy</h2>
+  <div class="faq">
+    <details open><summary>What if my environment is bigger than the offer covers?</summary><p>Each offer covers one site or one Azure tenant. If the kickoff call shows more than that, I quote the difference before any work starts, and you can cancel for a full refund.</p></details>
+    <details><summary>Do you need access to our devices?</summary><p>No. I work from exported configs and diagrams that you send. I do not log in to your production network.</p></details>
+    <details><summary>Can you implement the design too?</summary><p>I stay in the advisory seat. I can review your team's implementation against the design, and I can answer questions during your build.</p></details>
+    <details><summary>Which vendors do you cover?</summary><p>Azure, Palo Alto, Cisco, Arista, and Meraki are where I am strongest. Ask about anything else before buying and I will tell you plainly whether I am the right person.</p></details>
+  </div>
+</div></section>
+
+<style>
+.contact{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.contact p{color:var(--muted);margin-top:10px}.mail{font:500 18px var(--mono)}
+footer{border-top:1px solid var(--line);padding:22px 0;font-size:14px;color:var(--muted)}
+</style>
+<section id="contact"><div class="wrap contact">
+  <div><p class="tag">Contact</p><h2>Not sure which offer fits?</h2><p>Send two or three sentences about your network and what is changing. I reply within one business day.</p></div>
+  <a class="mail" href="mailto:hello@csmithglobal.com">hello@csmithglobal.com</a>
+</div></section>
+<footer><div class="wrap">© <span id="yr">2026</span> C Smith Global · Fort Worth, Texas</div></footer>
+
+<script>
+/* Paste Stripe Payment Links (or any checkout URL) here. Empty = the button opens an email instead. */
+var CHECKOUT={review:"https://buy.stripe.com/eVqbJ26XgcDn6UdfVoafS00",blueprint:"https://buy.stripe.com/6oUeVegxQ0UF5Q9fVoafS01",migration:"https://buy.stripe.com/8x2fZichAdHr1zTgZsafS02"};
+document.querySelectorAll("[data-offer]").forEach(function(a){var u=CHECKOUT[a.dataset.offer];if(u)a.href=u});
+document.getElementById("yr").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
